@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="FitZone Fitness Club"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="15dp"
+            android:background="#263238"
+            android:textColor="#FF6F00"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Membership Payment"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="15dp"/>
+
+        <EditText
+            android:id="@+id/edtMemberId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Member ID"
+            android:inputType="number"/>
+
+        <EditText
+            android:id="@+id/edtMonths"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Number of Months (1 to 24)"
+            android:maxLength="2"
+            android:inputType="number"/>
+
+        <TextView
+            android:id="@+id/txtPlan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Plan: -"
+            android:textSize="18sp"
+            android:paddingTop="10dp"/>
+
+        <TextView
+            android:id="@+id/txtTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Amount: 0.00 OMR"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FF6F00"
+            android:paddingBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#FF6F00"
+            android:textColor="#FFFFFF"
+            android:text="Calculate"/>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#263238"
+            android:textColor="#FFFFFF"
+            android:text="Save Payment"/>
+
+        <Button
+            android:id="@+id/btnReport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#FF6F00"
+            android:textColor="#FFFFFF"
+            android:text="Report View"/>
+
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#607D8B"
+            android:textColor="#FFFFFF"
+            android:text="Reset"/>
+
+        <Button
+            android:id="@+id/btnClose"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#B71C1C"
+            android:textColor="#FFFFFF"
+            android:text="Close"/>
+
+        <TextView
+            android:id="@+id/txtResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Payment Records"
+            android:textSize="18sp"
+            android:padding="10dp"/>
+
+    </LinearLayout>
+</ScrollView>

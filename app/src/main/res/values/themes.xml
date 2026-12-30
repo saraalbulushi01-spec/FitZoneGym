@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Own colour scheme: dark slate bar with orange accent -->
+    <style name="Theme.FitZoneGym" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#263238</item>
+        <item name="colorPrimaryDark">#1C262B</item>
+        <item name="colorAccent">#FF6F00</item>
+    </style>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Membership plans shown in the Spinner -->
+    <string-array name="plans">
+        <item>Basic</item>
+        <item>Standard</item>
+        <item>Premium</item>
+    </string-array>
+</resources>
